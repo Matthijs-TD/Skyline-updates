@@ -8,7 +8,7 @@ Deze repository bevat de ondertekende installatiebestanden en versie-informatie 
 
 [Nieuwste Skyline-versie](https://github.com/Matthijs-TD/Skyline-updates/releases/latest)
 
-Vanaf Skyline 0.6.0 kun je in **Instellingen → Updates** controleren op updates en een nieuwe versie installeren. Android kan eenmalig toestemming vragen voor het installeren vanuit Skyline, en kan bij een update om bevestiging vragen.
+Skyline 0.6.1 controleert tijdens gebruik automatisch op nieuwe versies en downloadt en installeert die zodra ze beschikbaar zijn. Android kan eenmalig toestemming vragen voor het installeren vanuit Skyline, en kan bij een update om bevestiging vragen. Het systeemvenster wordt dan zichtbaar getoond. Onder **Instellingen → Updates** kun je ook handmatig controleren en installeren.
 
 Heb je een oudere versie? Installeer de eerste versie met updater nog eenmalig op de tv. Instellingen blijven bij een update met dezelfde ondertekening behouden.
 
@@ -16,4 +16,4 @@ De updatebestanden zijn openbaar downloadbaar. Accountgegevens en privésleutels
 
 ## Huidige basisrelease
 
-Versie 0.5.22 is de bestaande ondertekende basisrelease en bevat zelf nog geen updater. De eerste versie met updater is 0.6.0, zodra die als ondertekende release wordt gepubliceerd.
+Versie 0.5.22 is de bestaande ondertekende basisrelease en bevat zelf nog geen updater. De versie met automatische updates is 0.6.1, zodra die als ondertekende release wordt gepubliceerd.
